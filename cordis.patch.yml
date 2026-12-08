@@ -1,0 +1,10 @@
+- insert:
+    - id: vercel-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: vercel
+        transport: stdio
+        command: npx
+        args: ['-y', 'mcp-remote', 'https://mcp.vercel.com']
+        startupTimeoutMs: 30000
+        failOnStartupError: false

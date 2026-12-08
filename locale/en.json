@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Vercel MCP connection",
+    "description": "Connects the official Vercel MCP server (https://mcp.vercel.com) via mcp-remote so its tools are available to the agent.",
+    "detail": "docs/DETAIL.md"
+  }
+}
